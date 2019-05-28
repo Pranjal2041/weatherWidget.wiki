@@ -1,4 +1,4 @@
-Welcome to the weatherWidget wiki!
+# Welcome to the weatherWidget wiki!
 
 
-Introduction to use of GitHub: https://guides.github.com/activities/hello-world/
+##### 1. Using GitHub; Tutorial: https://guides.github.com/activities/hello-world/
