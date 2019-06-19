@@ -1,1 +1,2 @@
-Welcome to the weatherWidget wiki!
+# Welcome to the weatherWidget wiki!
+
