@@ -5,7 +5,7 @@
 ## App design methods
 1. [Make a moving Gradient Background in Android](http://thetechnocafe.com/make-a-moving-gradient-background-in-android/)
 2. [Transparent Status Bar](https://stackoverflow.com/questions/51840891/android-studio-make-status-bar-background-complete-transparent-and-change-icon-c) : [**a0c6fe4**](https://github.com/Pranjal2041/weatherWidget/commit/a0c6fe43203ba86b89d930588776120401a89cd8)
-
+3. [Card View: Video](https://www.youtube.com/watch?v=HLM2_Pd2qE4)
 ## Recycler View
 1. [RecyclerView: developer.android](https://developer.android.com/guide/topics/ui/layout/recyclerview#java)
 2. [Working Example](https://www.geeksforgeeks.org/android-recyclerview/)
