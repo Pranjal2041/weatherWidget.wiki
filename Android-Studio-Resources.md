@@ -9,3 +9,4 @@
 ## Recycler View
 1. [RecyclerView: developer.android](https://developer.android.com/guide/topics/ui/layout/recyclerview#java)
 2. [Working Example](https://www.geeksforgeeks.org/android-recyclerview/)
+3. [Snap Helper](https://developer.android.com/reference/android/support/v7/widget/SnapHelper)
