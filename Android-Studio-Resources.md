@@ -11,7 +11,7 @@
 1. [RecyclerView: developer.android](https://developer.android.com/guide/topics/ui/layout/recyclerview#java)
 2. [Working Example](https://www.geeksforgeeks.org/android-recyclerview/)
 3. [Snap Helper](https://developer.android.com/reference/android/support/v7/widget/SnapHelper)
-4. [Heterogeneous RecyclerView](https://guides.codepath.com/android/Heterogenous-Layouts-inside-RecyclerView)
+4. [Heterogeneous RecyclerView](https://www.journaldev.com/12372/android-recyclerview-example)
 5. [ViewPager](https://developer.android.com/training/animation/screen-slide#java)
 
 ## HTML Parsing
