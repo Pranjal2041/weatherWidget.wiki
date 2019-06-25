@@ -16,3 +16,9 @@
 
 ## HTML Parsing
 1. [Parse with JSoup](https://medium.com/@ssaurel/learn-to-parse-html-pages-on-android-with-jsoup-2a9b0da0096f)
+
+## Can be implemented: [Collection Inspiration](https://guides.codepath.com/android/Must-Have-Libraries#standard-pack)
+1. [Many animations: can be used for app start](https://github.com/daimajia/AndroidViewAnimations)
+2. [Blurkit: fast blurring](https://github.com/CameraKit/blurkit-android)
+3. [Sensey: sensor events & detecting gestures](https://github.com/nisrulz/sensey)
+4. [Beautiful Bottom Bar](https://github.com/shetmobile/MeowBottomNavigation)
